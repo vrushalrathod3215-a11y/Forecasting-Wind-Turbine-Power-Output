@@ -38,7 +38,7 @@ Forecasting_Wind_Turbine_Power_Output/
 │   ├── preprocess_input.pkl
 │   └── model_metadata.pkl
 │
-├── WindTurbine_Prediction_AICTE.ipynb
+├── Forecasting_Wind_Turbine_Power_Output.ipynb
 │
 └── Wind_Turbine_Scada_Dataset.csv
 ```
@@ -157,12 +157,3 @@ Run all cells.
 **Vrushal Rathod**
 Machine Learning & AI Enthusiast
 India
-
----
-
-If you want, I can also give:
-
-* ⭐ Professional GitHub description (1 line)
-* ⭐ Topics/tags for GitHub
-* ⭐ LinkedIn project description
-* ⭐ Resume project description (very important for placements)
